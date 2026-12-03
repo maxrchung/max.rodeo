@@ -3,13 +3,17 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "bun --hot src/index.tsx",
-    "start": "bun src/index.tsx"
+    "dev": "bun --bun vite",
+    "build": "bun --bun vite build",
+    "preview": "bun --bun vite preview"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.5"
+    "@hono/vite-dev-server": "^0.26.1",
+    "@hono/vite-ssg": "^0.3.3",
+    "@types/bun": "^1.4.5",
+    "vite": "^8.4.1"
   },
   "dependencies": {
-    "hono": "^4.13.20"
+    "hono": "^4.13.23"
   }
 }
